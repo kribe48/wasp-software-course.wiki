@@ -1,0 +1,2 @@
+## Iteration 3 - Kristoffer
+During this iteration, I worked on adding the functionality for translating Rövarspråket, and also doing code review on the other functionalities implemented by the other team members. This iteration was a bit more tricky for me, since this is the first time I've worked with branches in Git. However, the documentation online regarding working in feature branches was easy and straightforward to follow. The same goes for the Pull Request functionality, which was easy to use for code reviewing.
