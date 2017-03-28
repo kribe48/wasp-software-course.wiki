@@ -3,3 +3,6 @@ Using Travis together with GitHub was really easy, and definitively a useful too
 
 ## Per
 I think it was nice to see how easy Travis was to integrate. We did not to any advanced stuff here but one can realize that in a more complex project, continuous integration could be really useful. In this iteration I also added the small but nice possibility to specify which text file to translate. It was nice to review another teams product, especially since their code was really clean and easy to follow. Their nice-looking code is probably mostly a result of their coding skills, but following the structured approach for implementing the software as we did in this project surely did not make it worse.
+
+## Shervin 
+The nice thing in this iteration was to see how easy and straightforward is using Travis for test-driven development purpose in Git. Regarding the reviewing another teams product (JohanFKson), I actually tried but I could not get it run and I guess it has something to do with Java version.    
